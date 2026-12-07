@@ -1,0 +1,17 @@
+streamlit
+streamlit-autorefresh
+pandas
+numpy
+plotly
+requests
+
+# ---- Version 2 (soil + crop recommendation + alerts DB) ----
+# scikit-learn
+# joblib
+# sqlalchemy
+
+# ---- Version 3 (leaf disease detection, forecasting, satellite) ----
+# ultralytics
+# opencv-python
+# pillow
+# tensorflow

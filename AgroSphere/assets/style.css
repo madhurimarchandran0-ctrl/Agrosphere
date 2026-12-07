@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Poppins:wght@300;400;500;600&display=swap');
+.stApp{
+  background:
+    radial-gradient(circle at 88% 6%, rgba(255,205,90,.30), transparent 28%),
+    radial-gradient(ellipse 60% 40% at 10% 0%, rgba(40,150,120,.28), transparent 60%),
+    radial-gradient(ellipse 80% 40% at 50% 110%, rgba(120,200,80,.22), transparent 60%),
+    linear-gradient(180deg,#031510 0%,#05291d 55%,#0a3a28 100%);
+  background-attachment:fixed;overflow-x:hidden;font-family:'Poppins',sans-serif}
+header[data-testid="stHeader"]{background:transparent}
+.block-container{padding:.8rem 1.2rem 1rem 1.2rem;max-width:100%}
+.hero{text-align:center;margin:4px 0}
+.hero h1{font-family:'Times New Roman',Times,serif!important;font-weight:700;font-size:clamp(2rem,4.2vw,3.4rem);
+  letter-spacing:.28em;padding-left:.28em;margin:0;line-height:1.1;
+  background:linear-gradient(90deg,#86efac,#fde68a,#5eead4,#86efac);background-size:300% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:shine 6s linear infinite,glow 3s ease-in-out infinite alternate}
+@keyframes shine{to{background-position:300% 0}}
+@keyframes glow{from{filter:drop-shadow(0 0 5px rgba(134,239,172,.5))}to{filter:drop-shadow(0 0 20px rgba(253,230,138,.85))}}
+.hero .sub{font-family:'Times New Roman',serif;font-style:italic;color:#b7d9c5;letter-spacing:.2em;font-size:.9rem;margin-top:2px}
+.live{display:flex;justify-content:center;gap:10px;align-items:center;margin:8px 0 0 0;font-size:.78rem;color:#9fd8b6;letter-spacing:.12em}
+.live b{background:#16a34a;color:#fff;padding:2px 10px;border-radius:4px;animation:bl 1.4s infinite}
+@keyframes bl{50%{opacity:.45}}
+.sec{font-family:'Orbitron',sans-serif;color:#e8fff1;letter-spacing:.18em;font-size:.82rem;text-transform:uppercase;margin:14px 0 8px 0;display:flex;align-items:center;gap:12px}
+.sec:before{content:"";width:30px;height:3px;background:linear-gradient(90deg,#4ade80,#fde047);border-radius:3px}
+.sec:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(134,239,172,.5),transparent)}
+.kpi,.glass{border-radius:16px;padding:12px 14px;background:linear-gradient(150deg,rgba(20,70,50,.62),rgba(4,20,14,.72));
+  backdrop-filter:blur(10px);border:1px solid rgba(134,239,172,.2);box-shadow:0 8px 26px rgba(0,0,0,.4)}
+.kpi{border-top:3px solid var(--c,#4ade80)}
+.k{font-family:'Orbitron',sans-serif;font-size:.64rem;letter-spacing:.18em;color:#86efac;text-transform:uppercase}
+.v{font-family:'Orbitron',sans-serif;font-weight:700;font-size:1.45rem;color:#fff;margin-top:4px;text-shadow:0 0 12px rgba(134,239,172,.45)}
+.s{color:#a9cdb8;font-size:.78rem;margin-top:2px}
+.chip{display:inline-block;padding:2px 10px;margin:3px 4px 0 0;border-radius:999px;font-size:.74rem;color:#d9ffe8;background:rgba(74,222,128,.14);border:1px solid rgba(74,222,128,.35)}
+.pill{display:inline-block;padding:2px 11px;border-radius:999px;font-size:.74rem;border:1px solid var(--c);color:var(--c);background:rgba(0,0,0,.3);box-shadow:0 0 9px var(--c)55}
+.boardwrap{max-height:430px;overflow:auto;border-radius:12px}
+.board{width:100%;border-collapse:separate;border-spacing:0 5px;font-size:.84rem}
+.board th{font-family:'Orbitron',sans-serif;font-size:.64rem;letter-spacing:.16em;color:#86efac;text-align:left;padding:4px 10px;position:sticky;top:0;background:#04170f;z-index:2}
+.board td{padding:6px 10px;color:#eafff3;background:rgba(20,70,50,.5);white-space:nowrap}
+.board tr td:first-child{border-radius:10px 0 0 10px;border-left:3px solid var(--c)}
+.board tr td:last-child{border-radius:0 10px 10px 0}
+.board tr:hover td{background:rgba(40,120,80,.55)}
+.al{border-radius:12px;padding:8px 12px;margin-bottom:6px;font-size:.82rem;color:#f1fff7;background:rgba(10,40,28,.8);border-left:4px solid var(--c)}
+.al b{color:var(--c);font-family:'Orbitron',sans-serif;font-size:.64rem;letter-spacing:.14em;margin-right:6px}
+.alwrap{max-height:430px;overflow:auto}
+.tip{font-size:.84rem;color:#dcfce7;padding:4px 0;border-bottom:1px dashed rgba(255,255,255,.1)}
+div[data-baseweb="select"]>div{background:rgba(8,40,28,.85)!important;border:1px solid rgba(134,239,172,.4)!important;color:#fff!important}
+label,.stSelectbox label p{color:#86efac!important;font-family:'Orbitron',sans-serif;letter-spacing:.14em;font-size:.7rem!important}
